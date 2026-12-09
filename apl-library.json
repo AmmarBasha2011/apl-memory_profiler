@@ -1,20 +1,20 @@
 {
-  "name": "memory_profiler",
-  "package": "memory-profiler",
-  "version": "1.0.0",
-  "title": "مكتبة memory_profiler — مكتبة memory_profiler للغة APL للغة APL",
-  "description": "مكتبة memory_profiler للغة APL. كلمات عربية للغة APL تلف حزمة memory_profiler.",
-  "entry": "memory_profiler_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "memory-profiler"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "memory_profiler"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-memory_profiler"
+ "name": "memory_profiler",
+ "package": "memory-profiler",
+ "version": "1.0.0",
+ "title": "مكتبة memory_profiler للغة APL",
+ "description": "مكتبة memory_profiler للغة APL. كلمات عربية للغة APL تلف حزمة memory_profiler.",
+ "entry": "memory_profiler_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "memory-profiler"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "memory_profiler"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-memory_profiler"
 }
