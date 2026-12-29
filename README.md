@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة memory_profiler للغة APL
 
 مكتبة memory_profiler للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `memory_profiler`.
